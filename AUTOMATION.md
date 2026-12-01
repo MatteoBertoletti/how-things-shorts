@@ -12,6 +12,7 @@ Channel: **Raw to Real** (@RawToRealStudio, id `UC9I7yZhKlFvd6mbtsXb4NMQ`). One 
 2. `git config` is not needed: commit with `git -c user.name=claude -c user.email=noreply@anthropic.com`. End every commit message with the two attribution lines given in the session system-reminder (Co-Authored-By + Claude-Session). Push with `git -c push.negotiate=true push origin main`.
 3. Deferred MCP tools (vidIQ, NextLev) must be loaded with ToolSearch `select:` before use.
    - Learned in the first cloud run (EP.13, 1 Dec): the repo is **already cloned in the working dir** (`/home/claude/how-things-shorts`, remote origin, push works with `git -c push.negotiate=true push origin main`); `add_repo` / `register_repo_root` may not even exist as tools -> skip them if so, do not waste time. Run `git pull` first.
+   - Learned 1 Dec (evening run): the clone can start on a **detached HEAD** with a stale local `main` -> push is rejected as non-fast-forward. Fix: `git checkout main && git merge --ff-only origin/main`, cherry-pick your commit, push.
    - `soundfile` is missing from the image: `tools/produce.sh` now auto-runs `pip install --break-system-packages soundfile numpy scipy pillow`. `npm i` is also done by the script.
    - Console "404" lines from `tools/stills.py` are harmless. Mixkit SFX download works from the cloud.
    - A produce run takes ~5 min here (not 25): run it in the background with `(nohup bash tools/produce.sh ... > /tmp/p.log 2>&1 &)` and poll with `sleep <=100; tail /tmp/p.log` (one Bash call must stay under 2 min).
