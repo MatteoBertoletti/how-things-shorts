@@ -6,6 +6,9 @@ set -euo pipefail
 EP="$1"; SHIFT="${2:-0}"
 cd "$(dirname "$0")/.."
 [ -d "episodes/$EP" ] || { echo "no episodes/$EP"; exit 2; }
+# fresh-session dependency check (soundfile is NOT in the image: this failed in the first cloud run)
+python3 -c "import soundfile, numpy, scipy, PIL" 2>/dev/null || pip install -q --break-system-packages soundfile numpy scipy pillow
+for b in ffmpeg node /usr/bin/google-chrome; do command -v $b >/dev/null || { echo "MISSING $b"; exit 3; }; done
 echo "$EP" > episodes/CURRENT
 [ -d node_modules/three ] || npm i --legacy-peer-deps --no-audit --no-fund >/dev/null 2>&1
 mkdir -p audio/sfx out
