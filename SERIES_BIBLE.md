@@ -183,12 +183,21 @@ Outlier research 23 Nov (vidIQ outliers, Shorts, channels <20-30k subs, last 3 m
 - Next batch: A = 10 s silent loops (reuse padlock cutaway), B = 40-55 s voiced mystery explainer. Compare 48 h reads.
 
 
-## Loop experiment log (updated Thu 26 Nov)
+## Loop experiment log (updated Tue 1 Dec, evening)
 | EP | object | views | note |
 |---|---|---|---|
-| 09 | padlock loop | 14.4K (52 likes) | engagement 66.3% stayed / 33.7% swiped, avg view 0:13 on 10 s (121.6%, loops are rewatched). Cover: whole padlock + key + glowing pins fill the frame |
-| 10 | click pen | 1.1K | flat since Wed evening. Frame 0 = small pen in empty dark space |
-| 11 | combination lock | 542 in 27 h | same family as padlock, so topic alone is not the driver. Frame 0 = small lock low in frame |
+| 09 | padlock loop | 14.7K (53 likes), Tue 24 Nov | engagement 66.3% stayed / 33.7% swiped, avg view 0:13 on 10 s (121.6%, loops are rewatched). Cover: whole padlock + key + glowing pins fill the frame. Only loop above 5K |
+| 10 | click pen | 1.2K (10 likes), Wed 25 Nov | flat. Frame 0 = small pen in empty dark space |
+| 11 | combination lock | 0.9K (3 likes), Wed 25 Nov | same family as padlock, so topic alone is not the driver. Frame 0 = small lock low in frame |
+| 12 | door latch | 1.5K (6 likes), Fri 27 Nov | full-bleed door frame 0 and still in the old band: frame 0 alone is not the lever |
+| 13 | hair clipper | 1.29K at 9.4 h (10 likes), Tue 1 Dec 12:00 | 1,236 at 5 h, then +54 in 4 h (vph 13): flat in the old band. Padlock had 3,250 at 3.5 h, so it is clearly below. Reciprocating eccentric-cam, small-channel outlier topic (138K / 178K for EngineeredWithin), did not transfer |
+
+Channel (vidIQ, 1 Dec): 25 subs (+5 in 7 d), 30.7K total views, 14 videos. Views of the last 7 days (18.5K) are almost all the padlock.
+
+### Decision rule status (1 Dec)
+Last loops counted: 5 of the 10 needed (ep09-ep13). Above 5K: 1 (padlock). Above 3K: 1. Rule not triggered formally (it needs 10 loops and the padlock is above 3K), but the trajectory is bad: 4 loops in a row at 0.9-1.5K, all everyday-object / lock-family cutaways with the same look. If loops 6-10 stay under 3K, the rule fires: change mechanism type or format.
+Early pivot decided 1 Dec (the owner is told): test a different **mechanism type** now instead of waiting 5 more days, inside the same loop format. Reason (vidIQ outliers, Shorts, <50K subs, last month, 8-11 s silent 3D cutaway loops): the big breakouts are **engines / gear trains / drivetrain**, not small everyday objects: 2-stroke engine 708K (649 subs), engine valve mechanism 817K (1.6K subs), gear rack 793K (3.8K subs), locomotive gearbox 661K, jet engine gearbox 497K, automatic gearbox 457K (13.9K subs), motorcycle kick start 134K (430 subs), engine oil 79K (1.1K subs), bar-clamp ratchet 136K. Everyday objects top out at 17-38K (SeeThroughWorks, 2.2K subs) or 372K (KnowFrame door latch, a bigger channel). Caveat: winners only, many are AI-labelled, engagement 0.1-0.3%, and we have no evidence yet that the audience for engines converts to subs.
+Test: ep14 planetary gear set (automatic transmission). If it is above 3K at 24 h, continue with drivetrain/engine objects (2-stroke, valve train, rack and pinion); if it is in the 1-1.5K band, the lever is not the object type and we go to a format change (split screen overview + close cross-section, or a title/cover test).
 Hypothesis: frame 0 must be a big, recognisable, full-bleed object. Outliers: KnowFrame door latch 370K (11 s), padlock mechanism 119K, EngineeredWithin hair clipper 138K (1K-sub channel).
 Plan: Fri 27 Nov 2 loops/day (12:00 door latch with full-bleed door, 18:00 hair clipper). Decision rule after 10 loops: >=3 above 5K views -> continue, none above 3K -> change mechanism type.
 Music: tools/loopmusic.py (96 BPM, seamless 10 s, optional transpose arg).
