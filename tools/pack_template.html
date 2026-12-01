@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EP.{{NN}} · {{TITLE}} — pacchetto da pubblicare</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 16px 16px 40px; background: #0f1115; color: #e8eaed; font: 16px/1.45 -apple-system, system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 520px; margin: 0 auto; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .sub { color: #9aa0a6; font-size: 14px; margin: 0 0 14px; }
+  video { width: 100%; max-height: 62vh; background: #000; border-radius: 12px; display: block; }
+  .btn { display: block; width: 100%; text-align: center; padding: 14px; margin: 12px 0 0; border-radius: 12px; background: #e0a24a; color: #1a1305; font-weight: 700; text-decoration: none; border: 0; font-size: 16px; }
+  .card { background: #181b21; border: 1px solid #2a2f38; border-radius: 12px; padding: 12px; margin-top: 14px; }
+  .card h2 { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #9aa0a6; margin: 0 0 8px; }
+  pre { margin: 0; white-space: pre-wrap; word-break: break-word; font: 15px/1.45 ui-monospace, Menlo, monospace; color: #f1f3f4; }
+  .copy { margin-top: 10px; width: 100%; padding: 11px; border-radius: 10px; border: 1px solid #3a4150; background: #232833; color: #e8eaed; font-size: 15px; font-weight: 600; }
+  .copy.ok { background: #1f6f43; border-color: #1f6f43; }
+  .when { background: #1d2a1f; border: 1px solid #2f4b34; border-radius: 12px; padding: 10px 12px; margin-top: 14px; font-size: 15px; }
+  .small { color: #9aa0a6; font-size: 13px; margin-top: 12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>EP.{{NN}} · {{OBJECT}}</h1>
+  <p class="sub">Loop 10 s, muto, solo musica · {{MECHANISM}}</p>
+
+  <video src="video.mp4" controls loop muted playsinline preload="metadata"></video>
+  <a class="btn" href="https://github.com/MatteoBertoletti/how-things-shorts/raw/main/episodes/{{EPDIR}}/{{EPDIR}}.mp4">⬇ Scarica il video (MP4, {{MB}} MB)</a>
+
+  <div class="when">📅 Da pubblicare {{WHEN}} · categoria <b>Education</b></div>
+
+  <div class="card"><h2>Titolo</h2><pre id="t">{{TITLE}}</pre><button class="copy" data-src="t">Copia titolo</button></div>
+
+  <div class="card"><h2>Descrizione</h2><pre id="d">{{DESCRIPTION}}</pre><button class="copy" data-src="d">Copia descrizione</button></div>
+
+  <div class="card"><h2>Tag</h2><pre id="g">{{TAGS}}</pre><button class="copy" data-src="g">Copia tag</button></div>
+
+  <div class="card"><h2>Commento fisso</h2><pre id="c">{{PINNED}}</pre><button class="copy" data-src="c">Copia commento</button></div>
+
+  <p class="small">Se il tasto Scarica non salva il file, tieni premuto il video nella chat o apri il link nel browser.</p>
+</main>
+<script>
+  document.querySelectorAll('.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var el = document.getElementById(b.dataset.src);
+      var txt = el.textContent;
+      var done = function () { var o = b.textContent; b.textContent = 'Copiato ✓'; b.classList.add('ok'); setTimeout(function () { b.textContent = o; b.classList.remove('ok'); }, 1400); };
+      var fallback = function () {
+        var r = document.createRange(); r.selectNodeContents(el);
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        try { document.execCommand('copy'); done(); } catch (e) {}
+      };
+      try { navigator.clipboard.writeText(txt).then(done, fallback); } catch (e) { fallback(); }
+    });
+  });
+</script>
+</body>
+</html>
