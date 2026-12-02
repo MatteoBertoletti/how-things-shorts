@@ -1,11 +1,11 @@
 # Idea queue (the evening task re-ranks it; production takes the READY item)
 Status: READY (build tonight) · NEXT · DONE epNN · REJECTED (reason)
-Rule: never the same mechanism twice in a row. Last built: ep13 hair clipper = crank/eccentric reciprocating. Since 1 Dec the queue favours engine / drivetrain objects (see SERIES_BIBLE "Decision rule status").
+Rule: never the same mechanism twice in a row. Last built: ep14 planetary gear set = rotary gear train + clutch band. Since 1 Dec the queue favours engine / drivetrain objects (see SERIES_BIBLE "Decision rule status").
 
 | # | Idea (object / mechanism) | Why | Status |
 |---|---|---|---|
-| 1 | Automatic transmission planetary gear set: sun gear, three planets on a carrier, ring gear, a clutch band that grabs the ring (glowing contact) | Gear-train outliers on small channels, all 8-11 s silent loops: Inside Machines-TK "automatic gearbox" 457K (sla3k20omn4, 13.9K subs), Mechanic Animation locomotive gearbox 661K (rMbXelDZlY4) and jet engine gearbox 497K (2DPUgh4-o4c, 3.2K subs), Dayaram gear rack 793K (uARB7nipSPs, 3.8K subs). Rotary gear train = new mechanism type, constant rotation = perfect seamless loop, big full-bleed gears for frame 0 | READY |
-| 2 | Bike freewheel: pawls and ratchet ring (the clicking) | Ratchet = satisfying + sound; "Quick-Release Bar Clamp Ratchet" 136K (BSUjkIj9qP4, 2.4K subs, 11 s) | NEXT |
+| 1 | Automatic transmission planetary gear set: sun gear, three planets on a carrier, ring gear, a clutch band that grabs the ring (glowing contact) | Gear-train outliers on small channels, all 8-11 s silent loops: Inside Machines-TK "automatic gearbox" 457K (sla3k20omn4, 13.9K subs), Mechanic Animation locomotive gearbox 661K (rMbXelDZlY4) and jet engine gearbox 497K (2DPUgh4-o4c, 3.2K subs), Dayaram gear rack 793K (uARB7nipSPs, 3.8K subs). Rotary gear train = new mechanism type, constant rotation = perfect seamless loop, big full-bleed gears for frame 0 | DONE ep14 |
+| 2 | Bike freewheel: pawls and ratchet ring (the clicking) | Ratchet = satisfying + sound; "Quick-Release Bar Clamp Ratchet" 136K (BSUjkIj9qP4, 2.4K subs, 11 s) | READY |
 | 3 | Two-stroke engine: piston, ports, crank, spark glow | Cutaway 3D "2-stroke engine" 708K (OdmOMTvShtQ, 649 subs, 11 s, 417x breakout), also SR channel 34K, 4-stroke 55K. Crank-slider like the clipper, so only after #1 and #2 | NEXT |
 | 4 | Engine valve train: camshaft lobe, rocker, valve spring (valve opens/closes) | Engine valve mechanism 817K (y2t6j7Wd5ig, 1.6K subs, 8 s, AI-labelled), cam-follower family; keep it a different look from the clipper cam (poppet valve + spring is the star) | NEXT |
 | 5 | Rack and pinion (steering rack, pinion turns, rack slides side to side) | Gear rack mechanism 793K (uARB7nipSPs, 316x breakout, 11 s); very simple, periodic back-and-forth | NEXT |
