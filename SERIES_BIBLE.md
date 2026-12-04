@@ -183,7 +183,7 @@ Outlier research 23 Nov (vidIQ outliers, Shorts, channels <20-30k subs, last 3 m
 - Next batch: A = 10 s silent loops (reuse padlock cutaway), B = 40-55 s voiced mystery explainer. Compare 48 h reads.
 
 
-## Loop experiment log (updated Thu 3 Dec, evening)
+## Loop experiment log (updated Fri 4 Dec, evening)
 | EP | object | views | note |
 |---|---|---|---|
 | 09 | padlock loop | 14.7K (53 likes), Tue 24 Nov | engagement 66.3% stayed / 33.7% swiped, avg view 0:13 on 10 s (121.6%, loops are rewatched). Cover: whole padlock + key + glowing pins fill the frame. Only loop above 5K |
@@ -191,7 +191,7 @@ Outlier research 23 Nov (vidIQ outliers, Shorts, channels <20-30k subs, last 3 m
 | 11 | combination lock | 0.9K (3 likes), Wed 25 Nov | same family as padlock, so topic alone is not the driver. Frame 0 = small lock low in frame |
 | 12 | door latch | 1.5K (6 likes), Fri 27 Nov | full-bleed door frame 0 and still in the old band: frame 0 alone is not the lever |
 | 13 | hair clipper | 1.43K at 33 h (9 likes), Tue 1 Dec 12:00 (read Wed 2 Dec, 20:26) | 1,236 at 5 h, 1,290 at 9 h, 1,364 at 17 h, 1,396 at 26 h, 1,429 at 33 h (vph 3.5-5): dead flat in the old band. Padlock had 3,250 at 3.5 h, so it is clearly below. Reciprocating eccentric-cam, small-channel outlier topic (138K / 178K for EngineeredWithin), did not transfer |
-| 14 | planetary gear set | NOT ON THE CHANNEL YET (Wed 2 Dec 20:26 and Thu 3 Dec evening) | vidIQ lists 13 Shorts, the newest is the hair clipper (1 Dec); channel video count still 15. EP.14 was delivered but has not been published, so the pivot test (engine/drivetrain type) has not started |
+| 14 | planetary gear set | NOT ON THE CHANNEL YET (Wed 2 Dec 20:26, Thu 3 Dec and Fri 4 Dec evening) | vidIQ lists 13 Shorts, the newest is the hair clipper (1 Dec); channel video count still 15. EP.14 was delivered but has not been published, so the pivot test (engine/drivetrain type) has not started |
 
 Channel (vidIQ, 2 Dec 20:26): 26 subs (27 on 1 Dec, 23 on 25 Nov), 32.1K total views (+1.4K in the last day), 15 videos (13 Shorts + 2 long). Views of the last 8 days (~11K) are almost all the padlock.
 
@@ -217,3 +217,12 @@ Music: tools/loopmusic.py (96 BPM, seamless 10 s, optional transpose arg).
 Loops counted: still 5 (ep09-ep13). Above 5K: 1 (padlock). Above 3K: 1. Last 4 loops 0.9-1.5K. Not triggered formally (needs 10 loops); the early pivot test cannot start until ep14/ep15 are published. Waiting is now the bottleneck, not ideas: 2 finished loops are in the drawer.
 Research 3 Dec (vidIQ outliers, Shorts, <50K subs, last month, 2 calls): same engine/drivetrain wave, new clusters. (1) ENGINE VALVE TRAIN is the biggest: Inside Machines-TK 1.3M (DcrW34C_Saw) + 594K, Narendra Meena 818K + 140K, cam-and-follower 38K, all 8-11 s silent 3D. (2) CLUTCH cluster: 342K, 40K, 40K (1-6K-sub channels). (3) TWO-STROKE ENGINE is trending right now (154K in 1 day on Inside Machines-TK, 328K in 6 days for a 621-sub channel). Caveats unchanged: winners only, many AI-labelled, engagement 0.1-0.3%, no proof it converts to subscribers (padlock: 14.7K views -> a few subs).
 Order from tonight: ep16 valve train (cam-follower, different type from ep15 crank-slider), then clutch, then two-stroke (crank-slider again, so not right after ep15).
+
+### Evening read, Fri 4 Dec (vidIQ)
+- Still no new Short since the hair clipper (1 Dec 12:00): vidIQ lists 13 Shorts, channel video count 15. ep14 planetary gear set, ep15 steam locomotive and ep16 valve train are all built (QA PASS) and unpublished: 3 loops in the drawer, the pivot test still has no data point.
+- Hair clipper (ep13) at ~3 days: 1,485 views, 9 likes (1,467 yesterday, +18, vph 18): dead flat in the old band. Padlock 14,748 (53 likes), door latch 1,539, click pen 1,195, combination lock 948.
+- Channel (vidIQ, from 27 Nov): 26 subs (25 on 27 Nov, 27 on 1 Dec), 32,230 total views (+106 since yesterday), 15 videos.
+### Decision rule status (4 Dec, evening)
+Loops counted: still 5 (ep09-ep13). Above 5K: 1 (padlock). Above 3K: 1. Last 4 loops: 0.9-1.5K. Rule not triggered (needs 10 loops, padlock is above 3K) and cannot progress until ep14-ep16 go live: the bottleneck is publication, not ideas.
+Research 4 Dec (vidIQ outliers, Shorts, <50K subs, 2 calls = 10 credits): the wave moves on. (1) CAR CLUTCH is confirmed as the next-strongest cluster: Inside Machines-TK 858.8K (8OWxcpojzmg, 11 s), Henu XH hydraulic clutch 359.5K (blIOgSXN-UA, 432 subs, 6 s, 85x). (2) NEW: car power window motor 140K in 1 day (The Machine Works, 12.1K vph, 11 s). (3) Hand-brake cluster alive (26K and 30.5K in 2-3 days, 400-1.8K-sub channels, 11 s). (4) Two-stroke engine still trending (171.5K, 25K) and a plain 4-stroke 26K in 1 day for a 354-sub channel. (5) Fuel injector 29K. Ignore: Infinite-zoom synthesizer 768K and ship-submarine 914K (different formats / 3 min). Caveats unchanged: winners only, some AI-labelled, engagement 0.1-1%, no proof of subscriber conversion.
+Order from tonight: READY ep17 car clutch (friction/spring, different from ep16 cam-follower); then two-stroke (crank-slider, not adjacent to ep15 any more), power window (worm + scissor), hand brake, swashplate.
